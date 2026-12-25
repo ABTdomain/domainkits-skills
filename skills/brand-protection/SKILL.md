@@ -17,7 +17,7 @@ Scan the domain landscape around a brand, evaluate each similar registration ind
 
 **Needs from the host:**
 
-- URL threat check: DomainKits does not provide one. If the user has connected a threat-check tool, ask once whether to use it in this scan; if none is connected or the user declines, mark the threat check Unavailable.
+- URL threat check: if the user has connected a threat-check tool, ask once whether to use it in this scan; if none is connected or the user declines, mark the threat check Unavailable.
 - Web fetch, only for page tracking and only under the fetch rule below.
 
 **Fetch rule.** If the user has connected a threat-check tool, ask once whether to run it before fetching any domain's pages in this task, and never fetch a domain it flags. Without a check, tell the user the domain's safety is unverified and fetch only with their go-ahead. Fetch read-only: no form submissions, no credential input, no file downloads.
@@ -92,6 +92,5 @@ For each selected domain:
 
 ## Limitations
 
-- Typosquat covers the mutation types the tool generates, not every possible lookalike.
 - This skill evaluates domains individually. It does not attribute domains to any person or organization.
 - Visual similarity is a model inference, not a measured value. Different models may assess it differently.

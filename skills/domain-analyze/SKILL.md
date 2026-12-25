@@ -11,7 +11,7 @@ description: Analyze a specific domain using registration, DNS, website, backlin
 
 - WHOIS / registration lookup, DomainKits: `whois`
 - DNS records (at least A, AAAA, MX, NS, TXT, CNAME; CAA when relevant), DomainKits: `dns`
-- URL threat check (malicious, phishing, or malware-hosting flags): DomainKits does not provide one. If the user has connected a threat-check tool, ask once whether to use it; if none is connected or the user declines, mark it Unavailable
+- URL threat check (malicious, phishing, or malware-hosting flags): if the user has connected a threat-check tool, ask once whether to use it; if none is connected or the user declines, mark it Unavailable
 - Backlink profile (rank, referring domains, spam score, and link-type distribution when the source provides it), DomainKits: `backlink_summary`
 - Cross-TLD registration data, DomainKits: `tld_check`
 - Public Suffix List rules and IDN / punycode conversion, for input normalization
