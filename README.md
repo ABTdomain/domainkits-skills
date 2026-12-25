@@ -57,7 +57,7 @@ Add to your MCP config:
 }
 ```
 
-Get your API key at [domainkits.com](https://domainkits.com). Guest access (no key) is also available with limited daily usage.
+Get your API key at [domainkits.com](https://domainkits.com). Guest access works without a key.
 
 ## Install
 
